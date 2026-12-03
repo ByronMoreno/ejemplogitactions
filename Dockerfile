@@ -1,6 +1,10 @@
 # Usar una imagen oficial de Python en su versión Alpine (extremadamente liviana)
 FROM python:3.14-alpine
 
+# Extra 
+# LABEL org.opencontainers.image.source="https://github.com/ByronMoreno/ejemplogitactions"
+# LABEL org.opencontainers.image.description="Proyecto de pruebas unitarias con Pytest"
+
 # Establecer el directorio de trabajo dentro del contenedor
 WORKDIR /app
 
