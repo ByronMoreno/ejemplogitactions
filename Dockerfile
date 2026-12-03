@@ -11,7 +11,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 # Copiar el resto del código de la aplicación al contenedor
-COPY app.py .
+COPY calculadora.py .
 
 # Eliminar carpetas innecesarias dentro del contenedor (como el entorno virtual local)
 RUN rm -rf venv
